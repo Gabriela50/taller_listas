@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taller de Listas - Restaurante</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Gestión de Pedido</h1>
+    <p class="subtitle">Restaurante - Taller de Listas en TypeScript</p>
+
+    <div class="card">
+      <h2>Agregar producto</h2>
+      <div class="form-group">
+        <input type="text" id="productName" placeholder="Nombre del producto" />
+        <input type="number" id="productPrice" placeholder="Precio del producto" min="1" />
+        <button id="addButton">Agregar</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Pedido actual</h2>
+      <ul id="orderList"></ul>
+      <p><strong>Total:</strong> $<span id="total">0</span></p>
+    </div>
+
+    <div class="card">
+      <h2>Estado del pedido</h2>
+      <p id="status">Esperando pedido...</p>
+
+      <div class="buttons">
+        <button id="takeOrderButton">Tomar pedido</button>
+        <button id="sendKitchenButton">Enviar a cocina</button>
+        <button id="serveOrderButton">Servir pedido</button>
+        <button id="payOrderButton">Pagar pedido</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="src/app.js"></script>
+</body>
+</html>
